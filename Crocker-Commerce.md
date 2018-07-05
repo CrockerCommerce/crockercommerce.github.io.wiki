@@ -1,10 +1,10 @@
 ## File Formats
 
-## Import/Export
+### Import/Export
 * [[Customer|customer-import-export]]
 * [[Product|product-import-export]]
 
-## EDI 
+### EDI 
 * [[Sales Order Import V2]]
 
 
