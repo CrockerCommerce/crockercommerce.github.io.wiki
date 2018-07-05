@@ -1,4 +1,3 @@
-# Sales Order Import V2
 The sales order import file allows customers to place orders using a file.
 
 ## Field Definitions
