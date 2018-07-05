@@ -27,3 +27,13 @@ The sales order import file allows customers to place orders using a file.
 * The customer and billing information is inferred by the FTP account used to upload the file
 * Product SKU is validated and price (including applicable discounts) is calculated during import 
 
+## Sample
+
+```
+PONumber,Name,Address1,Address2,City,State,Zip,Country,RDI,Phone,Email,ShippingMethod,Comments,SKU,Quantity
+TEST-187,Bernice L. Espino,137 Viking Drive,Unit 260,Westerville,OH,43081,,,740-792-4439,BerniceLEspino@jourrapide.com,3rd Party-FedEx Gr,Special Instructions,TEST-W,1
+TEST-187,Bernice L. Espino,137 Viking Drive,Unit 260,Westerville,OH,43081,,,740-792-4439,BerniceLEspino@jourrapide.com,3rd Party-FedEx Gr,Special Instructions,TEST-D-M,2
+TEST-187,Bernice L. Espino,137 Viking Drive,Unit 260,Westerville,OH,43081,,,740-792-4439,BerniceLEspino@jourrapide.com,3rd Party-FedEx Gr,Special Instructions,TEST-R,1
+TEST-187,Bernice L. Espino,137 Viking Drive,Unit 260,Westerville,OH,43081,,,740-792-4439,BerniceLEspino@jourrapide.com,3rd Party-FedEx Gr,Special Instructions,TEST-O-M,3
+TEST-187,Bernice L. Espino,137 Viking Drive,Unit 260,Westerville,OH,43081,,,740-792-4439,BerniceLEspino@jourrapide.com,3rd Party-FedEx Gr,Special Instructions,TEST-F-S,1
+```
