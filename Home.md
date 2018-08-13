@@ -6,5 +6,6 @@
 
 ### EDI  
 * [[Sales Order Import V2]]
+* [[Customer Specific Price Tier]]
 
 
