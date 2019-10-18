@@ -1,5 +1,0 @@
-
-CustomerID
-SKU
-Quantity
-Price
